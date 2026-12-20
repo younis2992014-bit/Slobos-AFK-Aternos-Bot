@@ -1,12 +1,12 @@
 {
-  "name": "AFK Bot",
+  "name": "justKEEPINGtheserverup ",
   "bot-account": {
     "username": "Slobot00",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
+    "ip": "smpe.play.hosting",
     "port": 27586,
     "version": "",
     "try-creative": false
@@ -44,9 +44,9 @@
   "movement": {
     "enabled": true,
     "circle-walk": {
-      "enabled": true,
+      "enabled": false,
       "radius": 4,
-      "speed": 3000
+      "speed": 104
     },
     "look-around": {
       "enabled": true,
